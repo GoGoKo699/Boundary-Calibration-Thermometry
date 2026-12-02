@@ -1,0 +1,17 @@
+# Boundary Calibration Thermometry
+
+> One calibrated end-site potential restores absolute thermometry in an equilibrium free-fermion chain with unknown hopping. Bulk ratio information and boundary calibration information combine through scalar nuisance projection.
+
+## Reading routes
+
+- [Start here](README.md). Question, main result, model and its limits.
+- [Exact theorem](science/model_and_main_theorem.md). Finite-chain Fisher matrix and an attainable scalar bound with an unknown nuisance scale.
+- [Asymptotics](science/asymptotics.md). Endpoint density, particle–hole sum, calibrated heat capacity and nominal population comparison.
+- [Finite-length crossover](science/finite_length.md). Finite-size cutoff, parity and the discrete thermal gap.
+- [Local readout](science/local_readout.md). Zero efficient information on one site and the fixed-window low-temperature law on two or more sites.
+- [Readout](science/readout.md). Quadratic SLD, Gaussian implementation and nominal-point pilot.
+- [Milestone map](learning/MILESTONES.md) and [educational bridge](learning/TSANG_ALBARELLI_DATTA_BRIDGE.md). Common learning route and source connections.
+- [Verification](verification/README.md). Commands, finite direct Fock-space checks and their scope.
+- [Related work](references/RELATED_WORK.md). Prior thermometry, orthogonality, and score projection.
+
+The scale is t = J/T in units with Boltzmann's constant one. The asymptotic harmonic-mean law assumes t and L/t large with fixed nonzero q = lambda/J of magnitude less than one. The risk claim is local at a nominal parameter point. The population comparison fixes the measurement basis at that point. Absolute spectroscopy, independently probed dynamics and uniform joint-limit pilot costs are separate models.
