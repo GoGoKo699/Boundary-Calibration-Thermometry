@@ -14,7 +14,7 @@ D_{\mathrm{rot}}=\frac{4}{\pi^2(1+q^2)^2}\log\min\{t,L\}+O_q(1).
 ```
 When $`t/L\to s\in(0,\infty)`$, along either parity subsequence, put
 ```math
-a=\operatorname{frac}\left(\frac{L}{2}+\frac{\arg(q+i)}{\pi}\right).
+a=\mathrm{frac}\left(\frac{L}{2}+\frac{\arg(q+i)}{\pi}\right).
 ```
 Here $`a`$ is constant along the subsequence and $`0\lt a\lt 1`$. The efficient
 information for $`\log T`$ converges to the discrete heat sum
@@ -29,7 +29,7 @@ Then
 ```math
 I_{\rm eff}\sim (t\epsilon_*)^2 e^{-t|\epsilon_*|},
 \qquad
-|\epsilon_*|=\frac{2\pi}{L}\operatorname{dist}(a,\mathbb Z)+O_q(L^{-2}).
+|\epsilon_*|=\frac{2\pi}{L}\mathrm{dist}(a,\mathbb Z)+O_q(L^{-2}).
 ```
 The exponential uses the exact energy. Replacing it by the leading gap within the
 exponential requires $`t/L^2\to0`$. Thus finite length can saturate the growth of

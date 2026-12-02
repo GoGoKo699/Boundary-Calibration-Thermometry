@@ -102,7 +102,7 @@ $`x\sqrt{1-x^2/4}(2-x^2)`$ changes sign at $`\sqrt2`$.
 The nonincreasing factor $`(1+q^2+qx)^{-2}`$ weights its positive part
 at least as much as its negative part relative to its value at
 $`\sqrt2`$. The unweighted integral is $`8/15\gt 0`$.
-For $`q\lt 0`$ use the staggering unitary $`S=\operatorname{diag}(1,-1,\ldots)`$
+For $`q\lt 0`$ use the staggering unitary $`S=\mathrm{diag}(1,-1,\ldots)`$
 and the particle-hole relation $`C_r^0(-q)=I_r-S C_r^0(q) S`$.
 Differentiating with respect to the argument gives
 $`Q_r(-q)=S Q_r(q) S`$, while $`S b(q)=-b(-q)`$ for two sites.

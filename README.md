@@ -1,8 +1,8 @@
 # Boundary Calibration Thermometry
 
-**Can one trusted energy scale calibrate a much larger quantum thermometer?** Take independent equilibrium copies of an open free-fermion chain with unknown temperature $`T`$` and hopping `$`J`$`. A single known end-site potential `$`\lambda`$` supplies the energy reference. The bulk determines the ratio `$`T/J`$, while the boundary determines how much of that information can be used for absolute thermometry.
+**Can one trusted energy scale calibrate a much larger quantum thermometer?** Take independent equilibrium copies of an open free-fermion chain with unknown temperature $`T`$ and hopping $`J`$. A single known end-site potential $`\lambda`$ supplies the energy reference. The bulk determines the ratio $`T/J`$, while the boundary determines how much of that information can be used for absolute thermometry.
 
-For $`t=J/T\to\infty`$` and `$`L/t\to\infty`$`, hold `$`q=\lambda/J`$` fixed with `$`0\lt |q|\lt 1`$`. The optimal information per copy for `$`\log T`$` with `$`J`$ unknown is
+For $`t=J/T\to\infty`$ and $`L/t\to\infty`$, hold $`q=\lambda/J`$ fixed with $`0\lt |q|\lt 1`$. The optimal information per copy for $`\log T`$ with $`J`$ unknown is
 
 ```math
 I_{\mathrm{eff}}\sim \frac{AC}{A+C},
@@ -12,7 +12,7 @@ A=\frac{\pi L}{6t},
 C=\frac{4q^2}{\pi^2(1+q^2)^2}\log t .
 ```
 
-Here $`A`$` is the calibrated bulk information. The boundary term `$`C`$` comes from particle–hole coherences across the Fermi point. Increasing `$`L`$` at a fixed position in the cold scaling regime first improves the bulk ratio estimate, then leaves the absolute-temperature measurement limited by the logarithmic boundary term. The crossover is at `$`L/t`$` of order `$`\log t`$.
+Here $`A`$ is the calibrated bulk information. The boundary term $`C`$ comes from particle–hole coherences across the Fermi point. Increasing $`L`$ at a fixed position in the cold scaling regime first improves the bulk ratio estimate, then leaves the absolute-temperature measurement limited by the logarithmic boundary term. The crossover is at $`L/t`$ of order $`\log t`$.
 
 | Measurement or model | Information for log temperature |
 |---|---|

@@ -18,8 +18,8 @@ The paper explains why a scalar estimation problem with unknown nuisance paramet
 
 | Anchor notation | Meaning for the chain |
 |---|---|
-| Scalar parameter of interest $`\beta`$` | `$`\log T`$`. The symbol `$`\beta`$ in the anchor stands for a general scalar target. |
-| Nuisance parameter $`\eta`$` | `$`\log J`$, with the physical end-site potential held fixed when taking the derivative. |
+| Scalar parameter of interest $`\beta`$ | $`\log T`$. The symbol $`\beta`$ in the anchor stands for a general scalar target. |
+| Nuisance parameter $`\eta`$ | $`\log J`$, with the physical end-site potential held fixed when taking the derivative. |
 | Quantum score $`S_j`$ | The centered symmetric logarithmic derivative for the indicated coordinate. |
 | Helstrom information matrix $`K`$ | The per-copy SLD Fisher matrix in physical parameter coordinates, with the symmetrized score covariance as its entries. |
 | Nuisance tangent space $`\Lambda`$ | The span of the log-hopping score at the operating point. |
@@ -30,17 +30,17 @@ In the anchor's geometry, the real inner product of centered observables is
 
 ```math
 \langle X,Y\rangle_\rho
-=\tfrac12\operatorname{Tr}\rho(XY+YX).
+=\tfrac12\mathrm{Tr}\rho(XY+YX).
 ```
 
-Write $`S_T`$` and `$`S_J`$` for the scores of `$`\log T`$` and `$`\log J`$`. A locally unbiased influence operator `$`D`$ must have
+Write $`S_T`$ and $`S_J`$ for the scores of $`\log T`$ and $`\log J`$. A locally unbiased influence operator $`D`$ must have
 
 ```math
 \langle S_T,D\rangle_\rho=1,\qquad
 \langle S_J,D\rangle_\rho=0.
 ```
 
-When the thermometry direction is identifiable, let $`U`$` be the projection of `$`S_T`$` onto the orthogonal complement of the nuisance span. Cauchy–Schwarz gives `$`\|D\|_\rho^2\ge 1/\|U\|_\rho^2`$`, with equality at `$`D=U/\|U\|_\rho^2`$`. In this model the norm `$`\|U\|_\rho^2`$ is the Schur complement of the hopping entry in the physical Fisher matrix. The projection is a local calculation at a specified operating point. For the protocol that selects a nominal measurement from data, see the [Gaussian readout](../science/readout.md).
+When the thermometry direction is identifiable, let $`U`$ be the projection of $`S_T`$ onto the orthogonal complement of the nuisance span. Cauchy–Schwarz gives $`\|D\|_\rho^2\ge 1/\|U\|_\rho^2`$, with equality at $`D=U/\|U\|_\rho^2`$. In this model the norm $`\|U\|_\rho^2`$ is the Schur complement of the hopping entry in the physical Fisher matrix. The projection is a local calculation at a specified operating point. For the protocol that selects a nominal measurement from data, see the [Gaussian readout](../science/readout.md).
 
 ## Connect the projection to the chain
 
